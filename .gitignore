@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+.csv*
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.local
+.env*.local
+
+# Database
+*.db
+*.sqlite3
+
+# Uploads
+backend/uploads/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+.next/
+out/
+
+# Test artifacts
+backend/_test.csv
+backend/_t.csv
+backend/test_api.py
+
+# Export artifacts
+backend/uploads/exports/
+
+# Private documentation & prompts (do not share)
+code_explainer.md
+AI_Data_Visualizer_Copilot_Prompt.md
+
+# Keys & secrets
+*.key
+*.pem
+*.p12
+*.pfx
+secrets.json
+secrets.yaml
+secrets.yml
+*secret*
+*api_key*
+*credentials*
